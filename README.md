@@ -1,14 +1,18 @@
 # Claude-mod: Ember and a neon status bar for Claude Code
 
-```
-CACHE ▌▌▌▌▌▌▌▌▌▌▌▌ 60m   Reused 97%   ■ Messages 9.0K   ■ Skills list 9.9K   ■ Tools 21K
-──────────────────────────────────────────────────────────────────────────
-> your message                                                                [Ember]
-──────────────────────────────────────────────────────────────────────────
-╭─ OPUS 5.6 high ── my-project main ─────────────────────────────────────╮
-│ CTX ▌▌▌▌▌▌▌▌▌▌ 13%  51K │ 5H ▌▌▌▌▌▌▌▌▌▌ 50%  38m │ WK ▌▌▌▌▌▌▌▌▌▌ 61%  3d │
-╰────────────────────────────────────────── $0.01 ── +12 -3 ── 00:01 ─╯
-```
+![Claude Code with Ember, the tokens and cache line, and the neon status bar](images/screenshot.png)
+
+*A real session, just after a click on Ember. The limits and changed lines are sample numbers.*
+
+## Meet Ember
+
+![Ember's moods: idle, working, needs you, finished, failed, asleep, clicked and muted](images/ember-moods.gif)
+
+Ember is the buddy that makes the sounds:
+
+- **Claude finishes, or you click Ember:** a tiny roar ([listen](ember/sounds/done.wav))
+- **The cache is about to go cold:** a small voice says "Warning!" ([listen](ember/sounds/warning.wav))
+- **You click the mouth:** Ember gets tape over it and stays quiet until you click again
 
 ## Install
 
