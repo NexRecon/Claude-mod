@@ -1,0 +1,9 @@
+{
+  "name": "ember",
+  "version": "0.1.0",
+  "description": "Ember the dragon, a tokens and cache line, and sounds",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "NexRecon"
+  }
+}

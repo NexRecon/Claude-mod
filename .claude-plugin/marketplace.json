@@ -1,0 +1,13 @@
+{
+  "name": "my-mods",
+  "owner": {
+    "name": "NexRecon"
+  },
+  "plugins": [
+    {
+      "name": "ember",
+      "source": "./ember",
+      "description": "Ember the dragon, a tokens and cache line, and sounds"
+    }
+  ]
+}
